@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Little Learners",
+    "slug": "little-learners",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "littlelearners",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.summayyakhalid.littlelearners"
+    },
+    "android": {
+      "package": "com.summayyakhalid.littlelearners",
+      "versionCode": 1,
+      "permissions": ["android.permission.POST_NOTIFICATIONS"]
+    },
+    "plugins": ["expo-notifications", "expo-document-picker"]
+  }
+}
